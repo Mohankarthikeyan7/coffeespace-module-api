@@ -1,0 +1,101 @@
+server:
+  http_listen_port: 9080
+  grpc_listen_port: 0
+
+positions:
+  filename: /tmp/positions.yaml
+
+clients:
+  - url: http://loki:3100/loki/api/v1/push
+
+scrape_configs:
+  # Docker container logs using service discovery
+  - job_name: docker
+    docker_sd_configs:
+      - host: unix:///var/run/docker.sock
+        refresh_interval: 5s
+    relabel_configs:
+      # Extract container name and remove the leading slash
+      - source_labels: ['__meta_docker_container_name']
+        regex: '/(.*)'
+        target_label: 'container'
+      # Get the service name from docker-compose labels
+      - source_labels: ['__meta_docker_container_label_com_docker_compose_service']
+        target_label: 'service'
+      # Get the project name from docker-compose labels
+      - source_labels: ['__meta_docker_container_label_com_docker_compose_project']
+        target_label: 'project'
+      # Add stream info (stdout/stderr)
+      - source_labels: ['__meta_docker_container_log_stream']
+        target_label: 'stream'
+    pipeline_stages:
+      # Parse JSON logs from Docker
+      - json:
+          expressions:
+            output: log
+            stream: stream
+            timestamp: time
+      # Use the parsed timestamp
+      - timestamp:
+          source: timestamp
+          format: RFC3339Nano
+      # Output the log content
+      - output:
+          source: output
+
+  # Alternative: File-based approach for all Docker containers (more reliable)
+  - job_name: docker_files
+    static_configs:
+      - targets:
+          - localhost
+        labels:
+          job: docker_files
+          __path__: /var/lib/docker/containers/*/*.log
+    pipeline_stages:
+      # Extract container ID from path
+      - regex:
+          expression: '/var/lib/docker/containers/(?P<container_id>[^/]+)/'
+      # Add container ID as label
+      - labels:
+          container_id: container_id
+      # Parse Docker JSON log format
+      - json:
+          expressions:
+            output: log
+            stream: stream
+            timestamp: time
+            attrs:
+      # Extract container name from attrs
+      - json:
+          source: attrs
+          expressions:
+            container_name: tag
+      # Clean up container name
+      - regex:
+          source: container_name
+          expression: '(?P<container_name>[^/]+)$'
+      # Set container label
+      - labels:
+          container: container_name
+      # Use timestamp from Docker
+      - timestamp:
+          source: timestamp
+          format: RFC3339Nano
+      # Output the actual log message
+      - output:
+          source: output
+
+  # System logs (optional)
+  - job_name: system
+    static_configs:
+      - targets:
+          - localhost
+        labels:
+          job: system
+          __path__: /var/log/*.log
+    pipeline_stages:
+      # Extract filename from path
+      - regex:
+          expression: '/var/log/(?P<filename>.+)'
+      - labels:
+          filename: filename

@@ -1,0 +1,65 @@
+version: "3.8"
+
+networks:
+  monitoring_net:
+    driver: bridge
+  app_app_net:
+    external: true # This references the existing app_net network
+
+services:
+  loki:
+    image: grafana/loki:2.9.1
+    container_name: loki
+    user: root
+    networks:
+      - monitoring_net
+      - app_app_net # Connect to app network to access containers
+    ports:
+      - "3100:3100"
+    command: -config.file=/etc/loki/local-config.yaml
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 256M
+    volumes:
+      - ./loki/loki-config.yaml:/etc/loki/local-config.yaml:ro
+      - ./loki/index:/loki/index
+      - ./loki/cache:/loki/cache
+      - ./loki/chunks:/loki/chunks
+      - ./loki/compactor:/loki/compactor
+
+  promtail:
+    image: grafana/promtail:2.9.1
+    container_name: promtail
+    networks:
+      - monitoring_net
+      - app_app_net # Connect to app network to discover containers
+    volumes:
+      - /var/log:/var/log:ro
+      - /var/lib/docker/containers:/var/lib/docker/containers:ro
+      - ./promtail-config.yaml:/etc/promtail/config.yml:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    command: -config.file=/etc/promtail/config.yml
+    depends_on:
+      - loki
+
+  grafana:
+    image: grafana/grafana:10.0.1
+    container_name: grafana
+    networks:
+      - monitoring_net
+      - app_app_net # Connect to app network
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana-storage:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: "honeymoon"
+    depends_on:
+      - loki
+
+volumes:
+  grafana-storage:

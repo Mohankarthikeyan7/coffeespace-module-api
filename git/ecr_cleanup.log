@@ -1,0 +1,487 @@
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 2 images
+Repository coffeespace-backend has 2 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 2 images
+Repository coffeespace-backend has 2 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 2 images
+Repository coffeespace-backend has 2 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 2 images
+Repository coffeespace-backend has 2 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 2 images
+Repository coffeespace-backend has 2 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 4 images
+Will delete 1 oldest images, keeping 3 newest
+Deleting old image: sha256:083efd38f04922a7c5204319e0a541383d3220e5fb5e1f9a93124420ab367e20 from coffeespace-backend
+{
+    "imageIds": [
+        {
+            "imageDigest": "sha256:083efd38f04922a7c5204319e0a541383d3220e5fb5e1f9a93124420ab367e20",
+            "imageTag": "102c386cda08628f3ead8b2b1c7789fd1a94633e"
+        }
+    ],
+    "failures": []
+}
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
+Cleaning up repository: coffeespace-frontend
+Repository coffeespace-frontend has 3 images
+Repository coffeespace-frontend has 3 images (≤ 3), nothing to delete.
+
+Cleaning up repository: coffeespace-backend
+Repository coffeespace-backend has 3 images
+Repository coffeespace-backend has 3 images (≤ 3), nothing to delete.
+
+ECR cleanup completed!
